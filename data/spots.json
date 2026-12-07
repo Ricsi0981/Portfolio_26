@@ -1,0 +1,128 @@
+{
+  "tabla": {
+    "title": "Hirdetőtábla",
+    "zone": "old",
+    "place": {
+      "x": 35.5,
+      "y": 18.38,
+      "r": 1.38
+    },
+    "icon": "notice",
+    "lines": [
+      "A falu hirdetőtáblája. Rajta régi cetlik a te írásoddal.",
+      "Szelektorok. Meta adatok. „Ezeket vettük.”",
+      "Tavalyi jegyzeteid. Valaki gondosan kitűzte őket."
+    ],
+    "project": "jegyzetek"
+  },
+  "otthon": {
+    "title": "Otthon",
+    "zone": "fields",
+    "place": {
+      "x": 19.31,
+      "y": 11.38,
+      "r": 1.31
+    },
+    "icon": "cottage",
+    "lines": [
+      {
+        "who": "lovag",
+        "t": "Az otthonom. Az ágy még mindig nyikorog, pont úgy, ahogy emlékeztem."
+      },
+      {
+        "who": "lovag",
+        "t": "Az asztalon egy félbehagyott levél. Nem olvasom el. Tudom, mi áll benne."
+      }
+    ]
+  },
+  "piheno": {
+    "title": "Pihenés",
+    "zone": "fields",
+    "place": {
+      "x": 25.38,
+      "y": 7.12,
+      "r": 1.38
+    },
+    "icon": "tree_blossom_hero",
+    "rest": true
+  },
+  "kapu": {
+    "title": "A kapu",
+    "zone": "north",
+    "place": {
+      "x": 32.0,
+      "y": 15.38,
+      "r": 1.81
+    },
+    "icon": "gate",
+    "lines": [
+      "A kapu zárva. A lakat új, a rozsda még nem találta meg.",
+      "A kőbe vésve: JÖVŐ FÉLÉV · 2027 TAVASZ.",
+      "A köd mögött, messze, ég egy ablak.",
+      {
+        "who": "lovag",
+        "t": "Majd. Nem most. De majd."
+      }
+    ],
+    "action": "rattle"
+  },
+  "merfold": {
+    "title": "Mérföldkő",
+    "zone": "north",
+    "place": {
+      "x": 35.62,
+      "y": 30.62,
+      "r": 1.19
+    },
+    "icon": "milestone",
+    "lines": [
+      "ÉSZAK. Alatta valaki egy szívet karcolt a kőbe, elég régen."
+    ],
+    "progress": true
+  },
+  "jovo1": {
+    "title": "Üres talapzat",
+    "zone": "north",
+    "place": {
+      "x": 26.62,
+      "y": 26.81,
+      "r": 1.5
+    },
+    "icon": "ghost",
+    "lines": [
+      "Üres talapzat. Valaki ide fog állni, csak még nem tudja, hogy ő az.",
+      "Ide kerül majd a következő félév egyik munkája."
+    ]
+  },
+  "jovo2": {
+    "title": "Üres talapzat",
+    "zone": "north",
+    "place": {
+      "x": 37.81,
+      "y": 22.81,
+      "r": 1.5
+    },
+    "icon": "pedestal",
+    "lines": [
+      "A kövön egy tábla: „Hamarosan.”",
+      "A köd úgy gomolyog körülötte, mintha már látna valakit, akit te még nem."
+    ]
+  },
+  "jovo3": {
+    "title": "Üres talapzat",
+    "zone": "north",
+    "place": {
+      "x": 25.62,
+      "y": 19.19,
+      "r": 1.5
+    },
+    "icon": "ghost",
+    "lines": [
+      "Ez a hely még üres.",
+      {
+        "who": "lovag",
+        "t": "Jövő tavasszal visszajövök ide. Hozok valamit."
+      }
+    ]
+  }
+}

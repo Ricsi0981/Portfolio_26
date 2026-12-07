@@ -44,12 +44,11 @@ kbd { font-family: var(--pixel); font-size: .85em; background: var(--paper); col
 #game canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
 
 /* zone colour grading + vignette over the canvas */
-#tint { position: fixed; inset: 0; pointer-events: none; mix-blend-mode: soft-light; transition: background 2.5s ease; background: rgba(255, 170, 70, .28); }
-body[data-zone="fields"] #tint { background: rgba(255, 240, 200, .14); }
-body[data-zone="north"] #tint { background: rgba(110, 150, 190, .45); }
+/* the tint colour comes from data/world.json (zone.tint) via --zone-tint */
+#tint { position: fixed; inset: 0; pointer-events: none; mix-blend-mode: soft-light; transition: background 2.5s ease; background: var(--zone-tint, rgba(255, 170, 70, .28)); }
 body.resting #tint { background: rgba(255, 180, 210, .35); }
 #vignette { position: fixed; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, transparent 55%, rgba(30, 15, 10, .45) 100%); }
-body[data-zone="north"] #vignette { background: radial-gradient(ellipse at center, transparent 40%, rgba(150, 170, 185, .55) 100%); }
+body[data-vignette="mist"] #vignette { background: radial-gradient(ellipse at center, transparent 40%, rgba(150, 170, 185, .55) 100%); }
 
 /* ---------------------------------------------------- pixel frame */
 .px-frame {
@@ -209,6 +208,7 @@ body[data-zone="north"] #vignette { background: radial-gradient(ellipse at cente
 #title .btn.primary:hover { background: var(--gold-2); border-color: var(--gold-2); }
 #title .btn.ghost:hover { background: rgba(255,255,255,.12); }
 .btn.big { font-size: 19px; padding: 14px 34px; }
+.btn:disabled { opacity: .5; cursor: wait; }
 .t-controls { margin-top: 26px; font-size: 14px; opacity: .8; }
 .t-controls kbd { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.3); }
 .t-loading { font-family: var(--pixel); font-size: 14px; margin-top: 18px; opacity: .7; height: 18px; }

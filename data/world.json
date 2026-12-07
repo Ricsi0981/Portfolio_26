@@ -1,0 +1,70 @@
+{
+  "$comment": "Zones are listed top (north) to bottom (south). Heights are in tiles (16px). The map is built in this order.",
+  "tileSize": 16,
+  "widthTiles": 64,
+  "zones": [
+    {
+      "id": "north",
+      "height": 34,
+      "title": "Északi út",
+      "sub": "Jövő félév · ami még nem történt meg",
+      "line": "A köd mögött ég egy ablak.",
+      "period": {
+        "name": "Északi út",
+        "label": "Jövő félév",
+        "sub": "Jövő félév · 2027 tavasz"
+      },
+      "future": true,
+      "music": "mist",
+      "tint": "rgba(110, 150, 190, .45)",
+      "vignette": "mist",
+      "sky": "mote",
+      "futureSlots": [
+        "Hamarosan.",
+        "Ez a hely még üres.",
+        "Jövő tavasszal."
+      ],
+      "fog": true
+    },
+    {
+      "id": "fields",
+      "height": 36,
+      "title": "Virágmezők",
+      "sub": "Ez a félév · amit most csinálsz",
+      "line": "Itt minden új. Még te is.",
+      "period": {
+        "name": "Virágmezők",
+        "label": "Ez a félév",
+        "sub": "Ez a félév · 2026 ősz"
+      },
+      "music": "spring",
+      "tint": "rgba(255, 240, 200, .14)",
+      "vignette": "warm",
+      "sky": "petal",
+      "fog": false
+    },
+    {
+      "id": "old",
+      "height": 48,
+      "title": "Óváros",
+      "sub": "Tavaly · amit itt tanultál",
+      "line": "A falu emlékszik mindenre, amit valaha készítettél.",
+      "period": {
+        "name": "Óváros",
+        "label": "Tavaly",
+        "sub": "Tavaly · 2025/26"
+      },
+      "music": "autumn",
+      "tint": "rgba(255, 170, 70, .28)",
+      "vignette": "warm",
+      "sky": "leaf",
+      "fog": false
+    }
+  ],
+  "start": {
+    "zone": "old",
+    "x": 32,
+    "y": 46.4,
+    "face": "up"
+  }
+}

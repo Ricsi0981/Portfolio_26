@@ -1,0 +1,504 @@
+{
+  "tavak": {
+    "title": "Nyaralótavak Magyarországon",
+    "date": "2025. szeptember",
+    "tags": [
+      "HTML",
+      "CSS",
+      "képek",
+      "aloldalak"
+    ],
+    "url": "projektek/regi/tavak/index.html",
+    "img": "projektek/kepek/tavak.jpg",
+    "task": "Ismertető oldal négy kisebb magyar tóról (Pécsi-tó, Bánki-tó, Tisza-tó, Vadása-tó): adatok, keletkezés, képgaléria és térkép.",
+    "learned": "Az első igazi weboldalam. Itt tanultam meg, hogyan épül fel egy HTML-dokumentum, hogyan kell képeket és mappákat rendezni, és hogy a kék háttér nem mindig jó ötlet.",
+    "zone": "old"
+  },
+  "nyaralo": {
+    "title": "Kiadó nyaraló a Mátrában",
+    "date": "2025. szeptember",
+    "tags": [
+      "HTML",
+      "táblázat",
+      "lista",
+      "háttérkép"
+    ],
+    "url": "projektek/regi/nyaralo/index.html",
+    "img": "projektek/kepek/nyaralo.jpg",
+    "task": "Egy hirdetési oldal egy mátraszentimrei nyaralóhoz: jellemzők listában, árak táblázatban, képek, elérhetőség.",
+    "learned": "Táblázatok (table, tr, td, th), felsorolások és a mailto: link. Meg az, hogy egy hirdetésnek először a lényeget kell mondania.",
+    "zone": "old"
+  },
+  "termekoldal": {
+    "title": "Termékoldal",
+    "date": "2025. október",
+    "tags": [
+      "HTML",
+      "CSS",
+      "navigáció",
+      "dobozok"
+    ],
+    "url": "projektek/regi/termekoldal/index.html",
+    "img": "projektek/kepek/termekoldal.jpg",
+    "task": "Egy webshop-szerű termékoldal menüvel (Product, Shop, Blog), oldalsávval és három iPhone-modell kártyájával.",
+    "learned": "Fejléc, menü, oldalsáv: az oldal szerkezete divekből. És az, hogy a cián meg a sárga együtt nagyon hangos.",
+    "zone": "old"
+  },
+  "formula1": {
+    "title": "Pozicionálás — Forma 1",
+    "date": "2025. október",
+    "tags": [
+      "CSS",
+      "position",
+      "absolute",
+      "relative"
+    ],
+    "url": "projektek/regi/formula1/index.html",
+    "img": "projektek/kepek/formula1.jpg",
+    "task": "A 2025-ös Forma 1-es csapatok (Red Bull, McLaren, Ferrari, Mercedes) oldala, ahol minden elem a CSS position tulajdonsággal kerül a helyére.",
+    "learned": "A static, relative, absolute, fixed és sticky közti különbség. Most már tudom, miért ugrik el néha egy doboz a képernyő sarkába.",
+    "zone": "old"
+  },
+  "nth-child": {
+    "title": "nth-child() gyakorló",
+    "date": "2025. október",
+    "tags": [
+      "CSS",
+      "szelektorok",
+      "nth-child",
+      "táblázat"
+    ],
+    "url": "projektek/regi/nth-child/index.html",
+    "img": "projektek/kepek/nth-child.jpg",
+    "task": "Listaelemek és táblázatsorok formázása csak szelektorokkal: minden második világoskék, a harmadik félkövér és piros, a páros sorok szürkék.",
+    "learned": "Az :nth-child() szelektort és azt, hogy HTML-módosítás nélkül, pusztán CSS-sel is mintát lehet vinni egy listába.",
+    "zone": "old"
+  },
+  "sakktabla": {
+    "title": "Sakktábla",
+    "date": "2025. október",
+    "tags": [
+      "CSS",
+      "grid",
+      "képek",
+      "ismétlődés"
+    ],
+    "url": "projektek/regi/sakktabla/index.html",
+    "img": "projektek/kepek/sakktabla.jpg",
+    "task": "Egy 8×8-as sakktábla felépítése HTML-lel és CSS-sel, bábukkal.",
+    "learned": "Hogyan lesz 64 egyforma elemből rendezett minta, és mennyire fontos az egységes méretezés.",
+    "zone": "old"
+  },
+  "flex": {
+    "title": "Flex teszt",
+    "date": "2025. november",
+    "tags": [
+      "CSS",
+      "flexbox"
+    ],
+    "url": "projektek/regi/flex/index.html",
+    "img": "projektek/kepek/flex.jpg",
+    "task": "Hét blokk elrendezése flexboxszal: irány, tördelés, igazítás.",
+    "learned": "A display: flex, a justify-content és az align-items. Azóta minden elrendezést flexben gondolok el először.",
+    "zone": "old"
+  },
+  "autok-dolgozat": {
+    "title": "Dolgozat — Autók",
+    "date": "2025. november",
+    "tags": [
+      "CSS",
+      "grid",
+      "dolgozat"
+    ],
+    "url": "projektek/regi/autok-dolgozat/index.html",
+    "img": "projektek/kepek/autok-dolgozat.jpg",
+    "task": "Dolgozatfeladat: oldalszerkezet építése megadott terv alapján, rácsos elrendezéssel.",
+    "learned": "Időre dolgozni. A kerettel (border) kirajzolt dobozok sokat segítenek, amíg az ember még nem látja a szerkezetet.",
+    "zone": "old"
+  },
+  "grid": {
+    "title": "Grid feladat",
+    "date": "2025. december",
+    "tags": [
+      "CSS",
+      "grid"
+    ],
+    "url": "projektek/regi/grid/index.html",
+    "img": "projektek/kepek/grid.jpg",
+    "task": "Hat elem elrendezése CSS griddel.",
+    "learned": "A grid-template-columns és a sorok/oszlopok gondolkodásmód. A flex egy sorban, a grid két irányban gondolkodik.",
+    "zone": "old"
+  },
+  "grid-gyakorlo": {
+    "title": "Grid gyakorló",
+    "date": "2025. november",
+    "tags": [
+      "CSS",
+      "grid",
+      "header",
+      "section"
+    ],
+    "url": "projektek/regi/grid-gyakorlo/index.html",
+    "img": "projektek/kepek/grid-gyakorlo.jpg",
+    "task": "Klasszikus oldalváz (fejléc, szekciók, lábléc) gridben.",
+    "learned": "A grid-area nevekkel szinte le lehet rajzolni az oldalt a CSS-ben.",
+    "zone": "old"
+  },
+  "kepkeretek": {
+    "title": "Képkeretek",
+    "date": "2025. november",
+    "tags": [
+      "CSS",
+      "border",
+      "képek"
+    ],
+    "url": "projektek/regi/kepkeretek/index.html",
+    "img": "projektek/kepek/kepkeretek.jpg",
+    "task": "Képek elhelyezése egy falon, mintha bekeretezett festmények lógnának egy szobában.",
+    "learned": "Pozicionálás egy háttérképen belül, keretek és árnyékok.",
+    "zone": "old"
+  },
+  "animaciok": {
+    "title": "CSS animáció — közlekedési lámpa",
+    "date": "2025. december",
+    "tags": [
+      "CSS",
+      "@keyframes",
+      "animation"
+    ],
+    "url": "projektek/regi/animaciok/index.html",
+    "img": "projektek/kepek/animaciok.jpg",
+    "task": "Egy közlekedési lámpa, amelynek színei CSS animációval váltakoznak.",
+    "learned": "A @keyframes, az animation-duration és a delay. Meg azt, hogy az animáció végén az elem visszaugrik az eredeti állapotába, hacsak nem mondod neki, hogy maradjon.",
+    "zone": "old"
+  },
+  "leopard": {
+    "title": "Leopárdok",
+    "date": "2025. december",
+    "tags": [
+      "HTML",
+      "CSS",
+      "képek"
+    ],
+    "url": "projektek/regi/leopard/index.html",
+    "img": "projektek/kepek/leopard.jpg",
+    "task": "Ismertető oldal leopárdokról, képekkel.",
+    "learned": "Képek mappába szervezése és egységes megjelenítése.",
+    "zone": "old"
+  },
+  "hajo": {
+    "title": "Hajó animáció",
+    "date": "2026. január",
+    "tags": [
+      "CSS",
+      "animation",
+      "transform"
+    ],
+    "url": "projektek/regi/hajo/index.html",
+    "img": "projektek/kepek/hajo.jpg",
+    "task": "Egy kis jelenet: tenger, felkelő nap és egy hajó, amely animációval elindul.",
+    "learned": "Több animáció összehangolása egy jelenetben, transform és keyframe-ek.",
+    "zone": "old"
+  },
+  "kepmeretezo": {
+    "title": "Képméretező gombok",
+    "date": "2026. január",
+    "tags": [
+      "JavaScript",
+      "onclick",
+      "style"
+    ],
+    "url": "projektek/regi/kepmeretezo/index.html",
+    "img": "projektek/kepek/kepmeretezo.jpg",
+    "task": "Gombok, amelyek egy kép méretét változtatják: keskenyít, lapít, magasít, szélesít, plusz színező.",
+    "learned": "Az első JavaScript-eseménykezelőim: getElementById, onclick és a style tulajdonság módosítása kódból.",
+    "zone": "old"
+  },
+  "slider": {
+    "title": "Csúszkás képméretező",
+    "date": "2026. február",
+    "tags": [
+      "JavaScript",
+      "input range",
+      "oninput"
+    ],
+    "url": "projektek/regi/slider/index.html",
+    "img": "projektek/kepek/slider.jpg",
+    "task": "A kép szélessége és magassága csúszkával állítható, a felirat gombbal törölhető vagy kiírható.",
+    "learned": "Az oninput esemény és a range input. A csúszka értékéből + \"px\" lesz a méret.",
+    "zone": "old"
+  },
+  "szovegformazo": {
+    "title": "Szövegformázó",
+    "date": "2026. január",
+    "tags": [
+      "JavaScript",
+      "DOM",
+      "console.log"
+    ],
+    "url": "projektek/regi/szovegformazo/index.html",
+    "img": "projektek/kepek/szovegformazo.jpg",
+    "task": "Gombok egy szöveg formázására: színez, nagyít, töröl.",
+    "learned": "A console.log mint barát, és hogy a 500px-es betűméret nem jó ötlet, de nagyon vicces.",
+    "zone": "old"
+  },
+  "szinezo": {
+    "title": "Színező",
+    "date": "2026. január",
+    "tags": [
+      "JavaScript",
+      "input",
+      "style"
+    ],
+    "url": "projektek/regi/szinezo/index.html",
+    "img": "projektek/kepek/szinezo.jpg",
+    "task": "A felhasználó beírja a színt és a méretet, a doboz pedig átszíneződik és átméreteződik.",
+    "learned": "Input mezők értékének kiolvasása (.value) és felhasználása a stílusban.",
+    "zone": "old"
+  },
+  "scss": {
+    "title": "Preprocesszorok — SCSS",
+    "date": "2026. január",
+    "tags": [
+      "SCSS",
+      "változók",
+      "beágyazás"
+    ],
+    "url": "projektek/regi/scss/index.html",
+    "img": "projektek/kepek/scss.jpg",
+    "task": "Egy oldal stílusa SCSS-ben megírva, majd CSS-re fordítva.",
+    "learned": "Változók, beágyazott szabályok és a fordítás lépése. A böngésző csak a CSS-t látja, a szép recept nálad marad.",
+    "zone": "old"
+  },
+  "random-allatok": {
+    "title": "Random gombok — állatok",
+    "date": "2026. február",
+    "tags": [
+      "JavaScript",
+      "tömbök",
+      "Math.random"
+    ],
+    "url": "projektek/regi/random-allatok/index.html",
+    "img": "projektek/kepek/random-allatok.jpg",
+    "task": "Gombnyomásra véletlenszerű állat (sarki róka, pelikán, aligátor) címe, leírása és képe jelenik meg.",
+    "learned": "Tömbök, indexek és a Math.floor(Math.random() * hossz) minta.",
+    "zone": "old"
+  },
+  "design-verziok": {
+    "title": "Dolgozat — Design verziók",
+    "date": "2026. február",
+    "tags": [
+      "JavaScript",
+      "gombok",
+      "csúszka"
+    ],
+    "url": "projektek/regi/design-verziok/index.html",
+    "img": "projektek/kepek/design-verziok.jpg",
+    "task": "Három gomb háromféle stílust ad egy bekezdésnek, egy csúszka pedig a kép méretét állítja.",
+    "learned": "Ugyanaz a tartalom többféle kinézettel. Ez a webdesign lényege dióhéjban.",
+    "zone": "old"
+  },
+  "kepmutato": {
+    "title": "Képmutató",
+    "date": "2026. február",
+    "tags": [
+      "JavaScript",
+      "tömbök",
+      "galéria"
+    ],
+    "url": "projektek/regi/kepmutato/index.html",
+    "img": "projektek/kepek/kepmutato.jpg",
+    "task": "Lapozható képgaléria (bal/jobb), felirattal, és új kép hozzáadásának lehetőségével.",
+    "learned": "Index léptetése és körbefordítása a tömb végén. Egy galéria tulajdonképpen egy tömb meg egy szám.",
+    "zone": "old"
+  },
+  "szamkitalalo": {
+    "title": "Találd ki, mire gondoltam!",
+    "date": "2026. február",
+    "tags": [
+      "JavaScript",
+      "if-else",
+      "számláló"
+    ],
+    "url": "projektek/regi/szamkitalalo/index.html",
+    "img": "projektek/kepek/szamkitalalo.jpg",
+    "task": "Számkitalálós játék 1 és 100 között: a gép sorsol, a játékos tippel, a program súg („Mondj nagyobbat”).",
+    "learned": "Feltételek, számláló és a játéklogika. Ez volt az első dolog, amivel tényleg játszani lehetett.",
+    "zone": "old"
+  },
+  "dobozok": {
+    "title": "Kilenc doboz — események",
+    "date": "2026. március",
+    "tags": [
+      "JavaScript",
+      "események",
+      "setTimeout",
+      "form"
+    ],
+    "url": "projektek/regi/dobozok/index.html",
+    "img": "projektek/kepek/dobozok.jpg",
+    "task": "Kilenc doboz, mindegyik más eseményre reagál: kattintás, hover, dupla kattintás, eltűnés és visszatérés, keypress, egérmozgás, űrlapküldés, számológép.",
+    "learned": "Szinte minden DOM-esemény egy helyen: onclick, ondblclick, onmouseover, onkeypress, onmousemove, onsubmit. Plusz a setTimeout.",
+    "zone": "old"
+  },
+  "dobozok-gyakorlo": {
+    "title": "Kilenc doboz — gyakorló",
+    "date": "2026. március",
+    "tags": [
+      "JavaScript",
+      "események"
+    ],
+    "url": "projektek/regi/dobozok-gyakorlo/index.html",
+    "img": "projektek/kepek/dobozok-gyakorlo.jpg",
+    "task": "A dobozos eseménykezelő feladat gyakorló változata.",
+    "learned": "Ugyanazt a feladatot másodszor megoldani gyorsabb, és ilyenkor jönnek elő a valódi kérdések.",
+    "zone": "old"
+  },
+  "dobozok-dolgozat": {
+    "title": "Kilenc doboz — dolgozat",
+    "date": "2026. március",
+    "tags": [
+      "JavaScript",
+      "dolgozat"
+    ],
+    "url": "projektek/regi/dobozok-dolgozat/index.html",
+    "img": "projektek/kepek/dobozok-dolgozat.jpg",
+    "task": "A dobozos feladat dolgozatként, időre.",
+    "learned": "Nyugodtan maradni, amikor a negyedik doboz nem jön vissza.",
+    "zone": "old"
+  },
+  "lc-terminal": {
+    "title": "LC Terminal — az első portfólió",
+    "date": "2026. május",
+    "tags": [
+      "HTML",
+      "CSS",
+      "animáció",
+      "JavaScript"
+    ],
+    "url": "projektek/regi/lc-terminal/boot.html",
+    "img": "projektek/kepek/lc-terminal.jpg",
+    "task": "Az első portfólióm nyitóképernyője: terminál-stílusú betöltés, zöld betűk, töltőcsík, majd egy „Boot” gomb.",
+    "learned": "Hangulatot teremteni pár sor CSS-sel. A „Boot” gomb egy portfóliónak indult, ami sosem készült el. Ez a falu az, ami utána jött.",
+    "note": "A „Boot” gomb egy nem létező oldalra (index.html) vezetett. Szándékosan nem javítottam ki: így maradt meg.",
+    "zone": "old",
+    "shotDelayMs": 3600
+  },
+  "homerseklet": {
+    "title": "Hőmérséklet-statisztika",
+    "date": "2026. június",
+    "tags": [
+      "JavaScript",
+      "diagram",
+      "tömbök"
+    ],
+    "url": "projektek/regi/homerseklet/index.html",
+    "img": "projektek/kepek/homerseklet.jpg",
+    "task": "Napi hőmérsékletek rögzítése és megjelenítése vonaldiagramként.",
+    "learned": "Adatból rajzolni: oszlopok magassága a mért érték alapján, dátumok léptetése.",
+    "zone": "old"
+  },
+  "kockadobo": {
+    "title": "Kockadobó statisztika",
+    "date": "2026. június",
+    "tags": [
+      "JavaScript",
+      "Math.random",
+      "statisztika"
+    ],
+    "url": "projektek/regi/kockadobo/index.html",
+    "img": "projektek/kepek/kockadobo.jpg",
+    "task": "Dobókocka-szimulátor, amely számolja, hányszor jött ki az egyes szám, és oszlopdiagramon mutatja.",
+    "learned": "Sok dobásnál a véletlen is kiegyenlítődik. Nem kell hinni benne, meg lehet nézni.",
+    "zone": "old"
+  },
+  "jegyzetek": {
+    "title": "Tavalyi jegyzetek",
+    "date": "2025/26",
+    "tags": [
+      "szelektorok",
+      "meta adatok",
+      "összefoglaló"
+    ],
+    "url": "projektek/regi/jegyzetek/szelektorok.txt",
+    "img": null,
+    "notes": true,
+    "task": "Saját jegyzeteim a félévről: szelektorok, meta adatok, a félév anyaga.",
+    "learned": "Amit leírsz, arra jobban emlékszel.",
+    "zone": "old"
+  },
+  "ismetles": {
+    "title": "Ismétlő dolgozat — CSS és JavaScript",
+    "date": "2026. szeptember",
+    "tags": [
+      "JavaScript",
+      "események",
+      "ismétlés"
+    ],
+    "url": "projektek/uj/ismetles/index.html",
+    "img": "projektek/kepek/ismetles.jpg",
+    "task": "Félév eleji ismétlés: gomb színének váltása, szöveg elrejtése, véletlenszám-dobás, lista bővítése.",
+    "learned": "Nyár után visszarázódni. Kapcsoló változóval (true/false) oda-vissza állapotot kezelni.",
+    "note": "A „Mutat / Elrejt” gomb még nem működik: a style.opacity-t függvényként hívtam meg. Javításra vár.",
+    "zone": "fields"
+  },
+  "filmek": {
+    "title": "Filmek megjelenítése",
+    "date": "2026. szeptember",
+    "tags": [
+      "JavaScript",
+      "tömbök",
+      "template literal",
+      "ciklus"
+    ],
+    "url": "projektek/uj/filmek/index.html",
+    "img": "projektek/kepek/filmek.jpg",
+    "task": "Filmcímek és plakátok tömbökben, „listáz” és „random” gombokkal, véletlenszerű korhatárral.",
+    "learned": "Template stringek (backtick) és for-ciklus: HTML-t építeni JavaScriptből. Az első lépés a fetch felé.",
+    "zone": "fields"
+  },
+  "adatletoltes": {
+    "title": "Adatletöltés — teendők",
+    "date": "2026. október",
+    "tags": [
+      "fetch",
+      "JSON",
+      "API"
+    ],
+    "url": "projektek/uj/adatletoltes/index.html",
+    "img": "projektek/kepek/adatletoltes.jpg",
+    "task": "Teendőlista letöltése egy nyilvános API-ról (jsonplaceholder), egy véletlenszerű teendő kiírása, és hogy kész van-e.",
+    "learned": "A fetch → .then(response.json()) → .then(feldolgozás) lánc. Az adat nem itt van, hanem valahol messze, és várni kell rá.",
+    "note": "Gombnyomásra hibát dob: a „szoveg” változót az if-ágakon belül hoztam létre, így kívül nem látszik. Javításra vár.",
+    "zone": "fields"
+  },
+  "kutyas": {
+    "title": "Kutyás — random kutyakép",
+    "date": "2026. november",
+    "tags": [
+      "fetch",
+      "API",
+      "képek"
+    ],
+    "url": "projektek/uj/kutyas/index.html",
+    "img": "projektek/kepek/kutyas.jpg",
+    "task": "Gombnyomásra egy véletlenszerű kutyafotó érkezik a dog.ceo API-ról.",
+    "learned": "Képet is lehet API-ból kapni: a válasz egy URL, amit beteszünk egy img src-be.",
+    "zone": "fields"
+  },
+  "filmkereso": {
+    "title": "MovieSearch — filmkereső",
+    "date": "2026. november",
+    "tags": [
+      "fetch",
+      "OMDb API",
+      "űrlap",
+      "Bootstrap"
+    ],
+    "url": "projektek/uj/filmkereso/index.html",
+    "img": "projektek/kepek/filmkereso.jpg",
+    "task": "Filmkereső cím és évszám alapján az OMDb API-val: a találatok plakáttal, címmel és évvel jelennek meg.",
+    "learned": "Űrlap onsubmit eseménye, preventDefault, URL összerakása a felhasználó adataiból, és a kapott lista kirajzolása.",
+    "zone": "fields"
+  }
+}

@@ -9,11 +9,11 @@
   <meta name="theme-color" content="#2a1d1a">
   <meta property="og:title" content="Hazatérés — Ricsi portfóliója">
   <meta property="og:description" content="Egy lovag hazatér. A falu emlékszik mindenre, amit valaha készített.">
-  <meta property="og:image" content="assets/minimap.png">
-  <link rel="icon" href="assets/favicon.png">
+  <meta property="og:image" content="assets/gen/minimap.png">
+  <link rel="icon" href="assets/gen/favicon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-zone="old">
+<body data-zone="old" data-vignette="warm">
   <div id="game"></div>
   <div id="tint" aria-hidden="true"></div>
   <div id="vignette" aria-hidden="true"></div>
@@ -107,7 +107,7 @@
         <dt><kbd>Esc</kbd></dt><dd>bezárás</dd>
       </dl>
       <p class="h-map-title">A falu térképe</p>
-      <img src="assets/minimap.png" alt="A falu térképe" id="h-map">
+      <img src="assets/gen/minimap.png" alt="A falu térképe" id="h-map">
       <p class="h-legend"><b>Lent</b> az Óváros (tavaly) · <b>középen</b> a Virágmezők (ez a félév) · <b>fent</b> az Északi út (jövő félév)</p>
     </div>
   </div>
@@ -122,7 +122,7 @@
       <h1>Hazatérés</h1>
       <p class="t-lede">Egy lovag hazatér. A falu emlékszik mindenre, amit valaha készített.<br><em>Ő már nem mindenre.</em></p>
       <div class="t-actions">
-        <button class="btn primary big" id="t-start">Indulás</button>
+        <button class="btn primary big" id="t-start" disabled>Indulás</button>
         <button class="btn ghost" id="t-skip">Csak a munkákat nézném</button>
       </div>
       <p class="t-controls"><kbd>WASD</kbd> séta · <kbd>E</kbd> beszélgetés · kattintás is működik · zenével a legjobb</p>
@@ -139,11 +139,8 @@
 
   <noscript><p style="padding:2em;color:#fff">A falu JavaScripttel él. Kapcsold be, és gyere vissza!</p></noscript>
 
+  <!-- Phaser 3 (vendored, MIT) is the only library. Everything else is ES modules in js/. -->
   <script src="lib/phaser.min.js"></script>
-  <script src="js/world-data.js"></script>
-  <script src="js/content.js"></script>
-  <script src="js/music.js"></script>
-  <script src="js/ui.js"></script>
-  <script src="js/game.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

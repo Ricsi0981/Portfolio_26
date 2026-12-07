@@ -1,6 +1,6 @@
 """Parametric pixel characters: every villager is a recipe (skin, hair, clothes, hat, quirks)
 rendered into a 4-direction walk sheet plus a large dialogue portrait."""
-from px import Canvas, hexc, shade, mix
+from .px import Canvas, hexc, shade, mix
 import math
 
 FW, FH = 20, 32          # frame size
@@ -793,26 +793,3 @@ def portrait(p, mood='calm'):
         c.ellipse(cx - 2, hy - 11, 14, 5, tc); c.put(cx - 2, hy - 17, tc)
     c.outline(.38)
     return c
-
-
-if __name__ == '__main__':
-    import sys
-    from PIL import Image
-    tests = [
-        dict(hair='#6b3b23', hairstyle='short', top='#2f5fa8', bottom='#4a3c34', acc=['cape', 'sword'], capecol='#2a4a8a'),
-        dict(kind='old', hair='#e8e8e8', hairstyle='wild', top='#6a3a8a', robe=True, glasses=True, beard='long', beardcol='#eeeeee', skin='light'),
-        dict(kind='kid', hair='#f0c050', hairstyle='ponytail', top='#e05a6a', dress=True, dresscol='#e05a6a', freckles=True, hat='flowers'),
-        dict(hair='#2a2a2a', hairstyle='bald', top='#7a5a3a', acc=['apron'], aproncol='#5a4a42', beard='full', skin='tan', kind='big'),
-        dict(kind='old', hair='#cfcfcf', top='#5a7a4a', hat='kerchief', hatcol='#b84a5a', acc=['cane']),
-        dict(hair='#2b1d1a', hairstyle='long', top='#3a8a7a', hat='wizard', hatcol='#3a2a6a', skin='brown'),
-        dict(hair='#a04020', hairstyle='curly', top='#d89a3a', hat='straw', hatcol='#e6c46a', freckles=True),
-        dict(kind='kid', hair='#3a2a20', hairstyle='spiky', top='#5a9a4a', hat='bandana', hatcol='#c03a3a'),
-    ]
-    sc = 4
-    out = Image.new('RGBA', (len(tests) * (FW * 3 + 4) * sc, (FH * 4 + PH + 8) * sc), (120, 160, 90, 255))
-    for k, t in enumerate(tests):
-        s = sheet(t).resize((FW * 3 * sc, FH * 4 * sc), Image.NEAREST)
-        out.alpha_composite(s, (k * (FW * 3 + 4) * sc, 0))
-        pimg = portrait(t).image().resize((PW * sc, PH * sc), Image.NEAREST)
-        out.alpha_composite(pimg, (k * (FW * 3 + 4) * sc, (FH * 4 + 4) * sc))
-    out.save(sys.argv[1] if len(sys.argv) > 1 else '/tmp/chars.png')

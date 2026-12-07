@@ -1,24 +1,38 @@
 """Buildings, trees, furniture and critters for the village — all drawn with code.
 Each prop registers: image, anchor (bottom-centre) and a collision footprint."""
-from px import Canvas, hexc, shade, mix, dither
+from .px import Canvas, hexc, shade, mix, dither
 import random, math
 
-PROPS = {}   # name -> dict(canvas, foot=(x, y, w, h) relative to image top-left) ; anchor = bottom-centre
-ANIMS = {}   # name -> list of canvases (frames)
+PROPS = {}   # name -> dict(c=canvas, foot=(x, y, w, h) relative to image top-left, fx=[...]) ; anchor = bottom-centre
+ANIMS = {}   # name -> dict(frames=[canvases], face='L'|'R', behavior='walk'|'swim'|'fly'|'circle', fps=n)
+
+# ---------------------------------------------------------------------------
+# Effects ("fx") are attached to props here and exported to the game, so the
+# engine never needs to know prop names. Offsets are relative to the prop's
+# anchor (bottom-centre), in pixels. Types understood by js/engine/effects.js:
+#   glow     {key, x, y, alpha, flicker, scale, tint, pulse}
+#   smoke    {x, y, tint}
+#   fountain {x, y}
+#   float    {}                       (gentle bobbing, used by ghosts)
+#   sprite   {anim, x, y, fps}        (an animated overlay, e.g. windmill blades)
+#   alpha    {value}
+# ---------------------------------------------------------------------------
 
 
-def reg(name, c, foot=None, outline=True, factor=0.4):
+def reg(name, c, foot=None, outline=True, factor=0.4, fx=None):
     if outline:
         c.outline(factor)
-    PROPS[name] = dict(c=c, foot=foot)
+    allfx = list(getattr(c, 'fx', [])) + list(fx or [])
+    PROPS[name] = dict(c=c, foot=foot, fx=allfx)
     return c
 
 
-def anim(name, frames, outline=True, factor=0.4):
+def anim(name, frames, outline=True, factor=0.4, face='L', behavior='walk', fps=4):
+    """face: which way the drawn frames look ('L' or 'R'); behavior: how the game moves it."""
     for f in frames:
         if outline:
             f.outline(factor)
-    ANIMS[name] = frames
+    ANIMS[name] = dict(frames=frames, face=face, behavior=behavior, fps=fps)
 
 
 H = hexc
@@ -235,8 +249,10 @@ def house(w, wall_h, roof_h, wall='timber', wallcol='#f1e2c0', roof='#c4483a', d
     # ridge highlight
     for i in range(4, w - 4):
         c.put(i, 1, rl)
-    # ---- chimney
+    # ---- chimney (also registers a smoke effect for the engine)
+    c.fx = []
     if chimney is not None:
+        c.fx.append(dict(type='smoke', x=chimney + 3 - w // 2, y=-Ht))
         x0 = chimney
         for j in range(-0, 8):
             for i in range(x0, x0 + 6):
@@ -1225,15 +1241,15 @@ def build_all():
     reg('house_e', *house(68, 26, 22, wall='timber', wallcol='#f6ecd8', roof='#3a8a9a', door=14, windows=[(32, 30), (50, 30)], chimney=50, seed=8))
     reg('cottage', *house(64, 24, 22, wall='stone', wallcol='#d8ccbc', roof='#c8a040', roofstyle='thatch', door=28, windows=[(8, 30), (46, 30)], chimney=10, seed=11))
     reg('tailor_house', *house(60, 24, 22, wall='plaster', wallcol='#fbe4e8', roof='#c84a6a', door=8, windows=[(30, 30), (46, 30)], sign=(24, 'needle'), seed=12))
-    reg('smithy', *smithy())
-    reg('tower', *tower())
-    reg('tent', *tent())
+    reg('smithy', *smithy(), fx=[dict(type='glow', key='glow_fire', x=21, y=-8, alpha=.6, flicker=.5, scale=.8)])
+    reg('tower', *tower(), fx=[dict(type='glow', key='glow_green', x=-13, y=-30, alpha=.25, flicker=.15, scale=.5), dict(type='smoke', x=-14, y=-10, tint='#9aff9a')])
+    reg('tent', *tent(), fx=[dict(type='glow', key='glow', x=0, y=-6, alpha=.35, flicker=.25, scale=.5, tint='#9ad8ff')])
     reg('stall_red', *stall('#d6344a', 'gadget'))
     reg('stall_blue', *stall('#3a6ad6', 'cloth', 2))
     reg('stall_green', *stall('#3aa05a', 'fruit', 3))
-    reg('fountain', *fountain())
+    reg('fountain', *fountain(), fx=[dict(type='fountain', x=0, y=-38)])
     reg('well', *well())
-    reg('lamp', *lamp())
+    reg('lamp', *lamp(), fx=[dict(type='glow', key='glow', x=0, y=-26, alpha=.45, flicker=.35)])
     reg('bench', *bench())
     reg('notice', *notice_board())
     for n in (1, 2, 3, 4):
@@ -1249,16 +1265,16 @@ def build_all():
     reg('anvil', *anvil_block())
     reg('dummy', *dummy())
     reg('rack', *weapon_rack())
-    reg('windmill', *windmill_base())
+    reg('windmill', *windmill_base(), fx=[dict(type='sprite', anim='windmill_blades', x=0, y=-52, fps=5)])
     reg('dovecote', *dovecote())
     reg('wagon', *wagon())
     reg('boat', *boat())
     reg('dock2', *dock(2)); reg('dock3', *dock(3))
-    reg('crystal', *crystal())
+    reg('crystal', *crystal(), fx=[dict(type='glow', key='glow_green', x=0, y=-14, alpha=.7, flicker=.35, pulse=1.25)])
     reg('hut', *hut())
     reg('gate', *gate())
     reg('pedestal', *pedestal())
-    reg('ghost', ghost()[0], None, outline=False)
+    reg('ghost', ghost()[0], None, outline=False, fx=[dict(type='float'), dict(type='alpha', value=.55)])
     reg('milestone', *milestone())
     reg('vane', *vane())
     reg('telescope', *telescope())
@@ -1275,26 +1291,26 @@ def build_all():
     reg('scrolldesk', *scroll_desk())
     reg('lute', *lute())
     reg('locket', heart_locket(), None)
-    reg('tower_far', tower_far(), None, outline=False)
+    reg('tower_far', tower_far(), None, outline=False, fx=[dict(type='alpha', value=.85), dict(type='glow', key='glow', x=0, y=-85, alpha=.5, flicker=.3, scale=.45)])
     for k, col in enumerate(('#ff6b8b', '#ffd84a', '#9b7bff')):
         reg(f'pot{k}', *flowerpot(col))
     for v in range(4):
         reg(f'flowers{v}', flower_patch(v), None, outline=False)
     reg('flowers_spring', flower_patch(9, ('#ff8ab0', '#ffffff', '#ffd84a', '#ff6b8b')), None, outline=False)
     # anims
-    anim('windmill_blades', [windmill_blades(f) for f in range(4)])
+    anim('windmill_blades', [windmill_blades(f) for f in range(4)], behavior='none', fps=5)
     for k in ('fox', 'pelican', 'gator', 'leopard', 'camel'):
-        anim(k, [pen_animal(k, 0), pen_animal(k, 1)])
+        anim(k, [pen_animal(k, 0), pen_animal(k, 1)], face='L')
     for name, col, mane in (('horse_red', '#a8381e', '#2a1a12'), ('horse_orange', '#e07a2a', '#5a2a10'), ('horse_white', '#e8e4dc', '#8a8a96'), ('horse_black', '#3a3236', '#1a1414')):
-        anim(name, [horse(col, 0, mane), horse(col, 1, mane)])
-    anim('chicken', [chicken(0), chicken(1)])
-    anim('cat', [cat(0), cat(1)])
+        anim(name, [horse(col, 0, mane), horse(col, 1, mane)], face='R')
+    anim('chicken', [chicken(0), chicken(1)], face='R')
+    anim('cat', [cat(0), cat(1)], face='L')
     for name, col in (('dog_a', '#c88a4a'), ('dog_b', '#f2f0ea'), ('dog_c', '#3a3034')):
-        anim(name, [dog(col, 0), dog(col, 1)])
-    anim('duck', [duck(0), duck(1)])
-    anim('pigeon', [pigeon(0), pigeon(1)])
+        anim(name, [dog(col, 0), dog(col, 1)], face='L')
+    anim('duck', [duck(0), duck(1)], face='R', behavior='swim')
+    anim('pigeon', [pigeon(0), pigeon(1)], face='R', behavior='circle', fps=8)
     for k, col in enumerate(('#ffd84a', '#ff8ab0', '#8ad0ff')):
-        anim(f'butterfly{k}', [butterfly(0, col), butterfly(1, col)], outline=False)
+        anim(f'butterfly{k}', [butterfly(0, col), butterfly(1, col)], outline=False, behavior='fly', fps=10)
     reg('smoke', smoke(), None, outline=False)
     reg('glow', glow(24), None, outline=False)
     reg('glow_green', glow(32, '#5aff9a'), None, outline=False)

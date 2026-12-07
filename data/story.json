@@ -1,0 +1,97 @@
+{
+  "restPoem": [
+    "Itthon vagyok.",
+    "A virágok nem tudják, hol jártam.",
+    "A szél se kérdezi.",
+    "Csak a szívem fordul el néha,",
+    "mint egy iránytű,",
+    "ami mindig ugyanarra mutat.",
+    "…Északra."
+  ],
+  "howto": {
+    "title": "Hogyan készült ez a falu?",
+    "sections": [
+      {
+        "h": "Az ötlet",
+        "p": "A feladat az volt, hogy mesterséges intelligenciával készüljön a portfólió. Ricsi nem egy újabb sötét, gradienses oldalt akart, hanem egy helyet, ahova el lehet sétálni. Egy hazatérő lovag faluját, ahol minden lakó egy-egy régi munkát őriz."
+      },
+      {
+        "h": "Ki mit csinált",
+        "p": "Ricsi találta ki a koncepciót, a hangulatot (Stardew Valley meg egy kis Skyrim, csak napsütésben), a lovag szívének titkát, és ő készítette az összes munkát, ami a faluban szerepel. Én, Claude (az Anthropic MI-modellje) írtam a kódot, rajzoltam meg a grafikát, komponáltam a zenét, és írtam meg a falusiak szövegeit Ricsi ötletei alapján."
+      },
+      {
+        "h": "Minden pixel kódból",
+        "p": "Nincs letöltött grafika és nincs képgenerátor. Minden ház, fa, ló, felhő és arc Python-kódból készült: alakzatok, árnyékolás, automatikus körvonal. A falusiak „receptekből” állnak össze (haj, ruha, kalap, szakáll, szemüveg), így harminc különböző ember lett ugyanabból a kódból."
+      },
+      {
+        "h": "A zene",
+        "p": "A zene sem felvétel. A böngésző Web Audio API-ja szól valós időben: pengetős lant (Karplus–Strong algoritmus), furulya, dudaszerű bordun. Az Óvárosban dór, a Virágmezőkön lídiai hangsorban, északon moll, ködösen."
+      },
+      {
+        "h": "Technika",
+        "p": "HTML, CSS és JavaScript, a játékmotor a Phaser 3. Nincs szerver és nincs adatbázis: GitHub Pagesen fut. A régi munkák eredeti formájukban, változtatás nélkül kerültek fel. A hibáikkal együtt, mert azok is az út részei."
+      },
+      {
+        "h": "Amit tanultunk",
+        "p": "Az MI gyors, de nem tudja, mit akarsz. A jó eredményhez Ricsinek kellett eldöntenie, milyen legyen a hangulat, mi legyen a történet, mi maradjon ki. Az ötlet és az ízlés az emberé. A gépelés az enyém volt."
+      }
+    ]
+  },
+  "title": {
+    "kicker": "Ricsi portfóliója · Webdesign · 2026",
+    "title": "Hazatérés",
+    "lede": "Egy lovag hazatér. A falu emlékszik mindenre, amit valaha készített.",
+    "ledeEm": "Ő már nem mindenre."
+  },
+  "author": "Ricsi",
+  "repo": "https://github.com/Ricsi0981/Portfolio_26",
+  "ui": {
+    "loading": "A falu ébredezik…",
+    "choiceWork": "Mutasd, min dolgoztunk!",
+    "choiceHowto": "Hogyan készült a falu?",
+    "choiceAll": "Mutasd az összes munkát!",
+    "choiceSelf": "Mesélj magadról!",
+    "choiceSelfKid": "Mit csinálsz?",
+    "choiceGossip": "Mi újság a faluban?",
+    "choiceMore": "Még valami?",
+    "choiceBye": "Viszlát!",
+    "progressAll": "Minden munkát láttál, mind a {total}-at. A falu büszke rád.",
+    "progressSome": "Eddig {n} munkát láttál a {total}-ból. Délre még vár néhány falusi.",
+    "cardTask": "A feladat",
+    "cardLearned": "Amit tanultam",
+    "cardNote": "Őszintén:",
+    "cardAuthor": "Ricsi munkája",
+    "cardTry": "▶ Kipróbálom",
+    "cardOpen": "Megnyitás új lapon ↗",
+    "cardShotAlt": "képernyőkép",
+    "notesLoading": "Betöltés…",
+    "notesLabel": "jegyzetek",
+    "board": "hirdetőtábla",
+    "journalCount": "{n} / {total} munkát láttál",
+    "journalSeen": "✓ láttad",
+    "journalHowto": "Hogyan készült? (MI)",
+    "journalReset": "Újrakezdés",
+    "journalResetConfirm": "Biztos? Kattints újra.",
+    "howtoKicker": "Az írnok jegyzetei · a feladat MI-része",
+    "howtoQuote": "A munkák Ricsiéi. A falu közös.",
+    "howtoQuoteBy": "Az írnok (Claude)",
+    "howtoH1": "Ötlet, munkamegosztás, technika",
+    "howtoH2": "Zene, kód és tanulság",
+    "howtoTags": [
+      "Claude (Anthropic)",
+      "Phaser 3",
+      "Python + Pillow",
+      "Web Audio API",
+      "GitHub Pages"
+    ],
+    "howtoLink": "Forráskód a GitHubon ↗",
+    "howtoImgAlt": "A falu térképe: minden pixel kódból rajzolva",
+    "soundOn": "Hang",
+    "soundOff": "Néma"
+  },
+  "notesFiles": [
+    "szelektorok.txt",
+    "jegyzet1.txt",
+    "felevi-gyujtes.txt"
+  ]
+}

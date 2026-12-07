@@ -1,0 +1,3 @@
+pillow>=10
+numpy>=1.24
+playwright>=1.40   # only for tools/shots.py and tools/smoke_test.py (then: playwright install chromium)
