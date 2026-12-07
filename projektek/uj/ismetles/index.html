@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Dolgozat – CSS és JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Dolgozat – CSS és JavaScript</h1>
+
+  <!-- 1. feladat -->
+  <section>
+    <h2>1. feladat – Gomb színe</h2>
+
+    <p>
+      Kattintásra változtasd meg a gomb színét!
+      Újabb kattintásra legyen újra kék.
+    </p>
+
+    <button id="gomb" id="colorBtn">Kattints rám!</button>
+  </section>
+
+
+  <!-- 2. feladat -->
+  <section>
+    <h2>2. feladat – Szöveg megjelenítése</h2>
+
+    <p>
+      A gomb megnyomására a szöveg tűnjön el,
+      újabb kattintásra jelenjen meg újra!
+    </p>
+
+    <p id="myText">Ez egy fontos szöveg.</p>
+
+    <button id="gomb2" id="toggleBtn">Mutat / Elrejt</button>
+  </section>
+
+
+  <!-- 3. feladat -->
+  <section>
+    <h2>3. feladat – Véletlenszám</h2>
+
+    <p>
+      A gomb megnyomására generálj egy 1 és 6 közötti
+      véletlenszámot, és írd ki!
+    </p>
+
+    <button id="randomBtn">Dobás!</button>
+
+    <div id="result">Itt lesz a szám</div>
+  </section>
+
+
+  <!-- 4. feladat -->
+  <section>
+    <h2>4. feladat – Lista bővítése</h2>
+
+    <p>
+      Írj valamit az input mezőbe!
+      A gomb megnyomására kerüljön a szöveg egy tömb végére.
+    </p>
+
+    <input type="text" id="itemInput" placeholder="Írj be valamit">
+
+    <button id="addBtn">Hozzáadás</button>
+
+    <ul id="itemList">
+    </ul>
+  </section>
+
+
+  <!-- 5. feladat -->
+  <section>
+    <h2>5. feladat – Találd ki a számot!</h2>
+
+    <p>
+      A gép gondoljon egy 1 és 10 közötti számra.
+      Írj be egy tippet, majd kattints a gombra!
+    </p>
+
+    <p>
+      Ha eltaláltad, jelenjen meg:
+      <strong>„Gratulálok, eltaláltad!”</strong>
+    </p>
+
+    <p>
+      Ha nem találtad el, jelenjen meg:
+      <strong>„Nem talált!”</strong>
+    </p>
+
+    <input type="number" id="guessInput">
+
+    <button id="guessBtn">Tipp</button>
+
+    <p id="message"></p>
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

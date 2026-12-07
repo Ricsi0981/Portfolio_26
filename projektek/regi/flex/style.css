@@ -1,0 +1,14 @@
+div.nagydoboz {
+  width: 800px;
+  height: 400px;
+  background-color: blue;
+  
+  flex-direction: column-reverse;
+}
+
+.kisdoboz {
+  background-color: rgb(183, 116, 246);
+  font-size: xx-large;
+  padding: 20px;
+  margin: 20px;
+}

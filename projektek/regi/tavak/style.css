@@ -1,0 +1,18 @@
+body {
+  background-image: url("grass.jpg");
+  font-family: Verdana;
+  color: #fff;
+}
+
+.nagydoboz {
+  background-color: #0088ff;
+  border-radius: 20px;
+  padding-left: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+td.map img {
+  width: 100px;
+}

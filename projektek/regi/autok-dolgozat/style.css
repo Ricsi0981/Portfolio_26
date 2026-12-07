@@ -1,0 +1,8 @@
+* {
+  border: red 1px solid;
+}
+
+#container {
+  display: grid;
+  grid-template-areas: ;
+}

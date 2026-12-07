@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Hazatérés — Ricsi portfóliója</title>
+  <meta name="description" content="Ricsi webdesign-portfóliója: egy sétálható középkori falu, ahol minden lakó egy-egy munkát őriz. Mesterséges intelligenciával készült.">
+  <meta name="author" content="Ricsi">
+  <meta name="theme-color" content="#2a1d1a">
+  <meta property="og:title" content="Hazatérés — Ricsi portfóliója">
+  <meta property="og:description" content="Egy lovag hazatér. A falu emlékszik mindenre, amit valaha készített.">
+  <meta property="og:image" content="assets/minimap.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-zone="old">
+  <div id="game"></div>
+  <div id="tint" aria-hidden="true"></div>
+  <div id="vignette" aria-hidden="true"></div>
+
+  <!-- HUD -->
+  <header id="hud" hidden>
+    <div id="zone-chip"><span id="zone-name">Óváros</span><span id="zone-sub">Tavaly</span></div>
+    <nav id="hud-buttons">
+      <button id="btn-journal" title="Krónika — minden munka egy helyen (J)"><span class="ico">📜</span><span class="lbl">Krónika</span><span id="progress-mini">0/34</span></button>
+      <button id="btn-sound" title="Hang ki/be (M)"><span class="ico" id="sound-ico">♪</span><span class="lbl" id="sound-lbl">Hang</span></button>
+      <button id="btn-help" title="Irányítás (H)"><span class="ico">?</span></button>
+    </nav>
+  </header>
+
+  <!-- interaction prompt floating over the world -->
+  <div id="prompt" hidden><kbd>E</kbd><span id="prompt-text"></span></div>
+
+  <!-- zone banner -->
+  <div id="banner" aria-live="polite"><div class="b-sub"></div><div class="b-title"></div><div class="b-line"></div></div>
+
+  <!-- dialogue -->
+  <section id="dialogue" hidden role="dialog" aria-label="Párbeszéd">
+    <div class="d-portrait"><canvas id="d-face" width="48" height="48"></canvas></div>
+    <div class="d-body">
+      <div class="d-name"><span id="d-name"></span><span id="d-role"></span></div>
+      <p id="d-text"></p>
+      <div id="d-choices"></div>
+      <div class="d-next" id="d-next">▼</div>
+    </div>
+  </section>
+
+  <!-- project card -->
+  <div id="card-wrap" hidden>
+    <article id="card" role="dialog" aria-modal="true" aria-labelledby="c-title">
+      <button class="c-close" id="c-close" aria-label="Bezár">✕</button>
+      <div id="c-tabs"></div>
+      <div class="c-grid">
+        <div class="c-media">
+          <div id="c-shot"><img id="c-img" alt=""></div>
+          <div id="c-viewer" hidden>
+            <div class="v-bar"><span class="v-dots"><i></i><i></i><i></i></span><span id="v-url"></span><button id="v-full" title="Teljes képernyő">⤢</button><button id="v-close" title="Vissza a képhez">✕</button></div>
+            <iframe id="v-frame" title="Élő munka" loading="lazy"></iframe>
+          </div>
+          <pre id="c-notes" hidden></pre>
+        </div>
+        <div class="c-text">
+          <div class="c-kicker" id="c-kicker"></div>
+          <h2 id="c-title"></h2>
+          <blockquote id="c-quote"></blockquote>
+          <h3>A feladat</h3>
+          <p id="c-task"></p>
+          <h3>Amit tanultam</h3>
+          <p id="c-learned"></p>
+          <div id="c-note" hidden></div>
+          <ul id="c-tags"></ul>
+          <div class="c-actions">
+            <button class="btn primary" id="c-try">▶ Kipróbálom</button>
+            <a class="btn" id="c-open" target="_blank" rel="noopener">Megnyitás új lapon ↗</a>
+          </div>
+          <div class="c-author">Ricsi munkája</div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- journal -->
+  <div id="journal-wrap" hidden>
+    <aside id="journal" role="dialog" aria-modal="true" aria-label="Krónika">
+      <button class="c-close" id="j-close" aria-label="Bezár">✕</button>
+      <div class="j-head">
+        <div class="c-kicker">A lovag krónikája</div>
+        <h2>Minden munka egy helyen</h2>
+        <p class="j-intro">Sétálni jobb. De ha sietsz: itt van minden, amit a falu őriz.</p>
+        <div class="j-progress"><div class="j-bar"><i id="j-bar"></i></div><span id="j-count"></span></div>
+      </div>
+      <div id="j-list"></div>
+    </aside>
+  </div>
+
+  <!-- help -->
+  <div id="help-wrap" hidden>
+    <div id="help" role="dialog" aria-modal="true">
+      <button class="c-close" id="h-close" aria-label="Bezár">✕</button>
+      <h2>Irányítás</h2>
+      <dl>
+        <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / nyilak</dt><dd>séta (<kbd>Shift</kbd> = futás)</dd>
+        <dt><kbd>E</kbd> / <kbd>Space</kbd></dt><dd>beszélgetés, továbblépés</dd>
+        <dt>kattintás / érintés</dt><dd>odasétálás (falusira kattintva beszélgetés)</dd>
+        <dt><kbd>J</kbd></dt><dd>Krónika: az összes munka listája</dd>
+        <dt><kbd>M</kbd></dt><dd>hang ki/be</dd>
+        <dt><kbd>Esc</kbd></dt><dd>bezárás</dd>
+      </dl>
+      <p class="h-map-title">A falu térképe</p>
+      <img src="assets/minimap.png" alt="A falu térképe" id="h-map">
+      <p class="h-legend"><b>Lent</b> az Óváros (tavaly) · <b>középen</b> a Virágmezők (ez a félév) · <b>fent</b> az Északi út (jövő félév)</p>
+    </div>
+  </div>
+
+  <!-- rest scene -->
+  <div id="rest" hidden><div id="rest-lines"></div><div class="rest-hint">bármelyik gomb: felállsz</div></div>
+
+  <!-- title screen -->
+  <section id="title">
+    <div class="t-inner">
+      <div class="t-kicker">Ricsi portfóliója · Webdesign · 2026</div>
+      <h1>Hazatérés</h1>
+      <p class="t-lede">Egy lovag hazatér. A falu emlékszik mindenre, amit valaha készített.<br><em>Ő már nem mindenre.</em></p>
+      <div class="t-actions">
+        <button class="btn primary big" id="t-start">Indulás</button>
+        <button class="btn ghost" id="t-skip">Csak a munkákat nézném</button>
+      </div>
+      <p class="t-controls"><kbd>WASD</kbd> séta · <kbd>E</kbd> beszélgetés · kattintás is működik · zenével a legjobb</p>
+      <div class="t-loading" id="t-loading">A falu ébredezik…</div>
+    </div>
+    <footer class="t-foot">Készült mesterséges intelligenciával (Claude) · minden pixel és hang kódból</footer>
+  </section>
+
+  <!-- touch controls -->
+  <div id="touch" hidden>
+    <div id="stick"><div id="knob"></div></div>
+    <button id="touch-act" aria-label="Beszélgetés">E</button>
+  </div>
+
+  <noscript><p style="padding:2em;color:#fff">A falu JavaScripttel él. Kapcsold be, és gyere vissza!</p></noscript>
+
+  <script src="lib/phaser.min.js"></script>
+  <script src="js/world-data.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

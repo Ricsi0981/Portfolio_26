@@ -1,0 +1,47 @@
+Szelektorok
+
+a css építőeleme a Szelektor.
+
+általános alak
+
+szelektor {
+TUlajdonság: érték;
+}
+
+Szelektorfélék:
+
+Elem
+Szemantikus elemek
+class
+id
+szülő-gyerek, leszármazott
+attribútum
+
+Elem (tag) szelektor
+
+Közvetlenül egy HTML elemet formázunk.
+
+p { color:blue; }
+
+az összes p kék színű betúk lesznek
+header: háttere világos kék lesz
+footer 12 es betűméret lesz
+
+a "class" os p-k vastag betűs, piros betősek lesznek
+
+az a P amin "focim" id lesz, 24 es betutipus lesz.
+
+csoportositas:
+
+h1, h2, h3 { color: navy; }
+
+Állapotok:
+
+a:hover { color:red; }
+
+
+
+
+
+
+

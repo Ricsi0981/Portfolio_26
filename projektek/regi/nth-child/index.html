@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nth-child() gyakorló feladat</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* 
+        ------------------------------------------
+        FELADATOK – csak tájékoztatásul, a tanulók a style.css-ben dolgoznak!
+        1. Minden listaelem (li) kapjon halvány szürke háttérszínt.
+        2. Minden második listaelem (2., 4., 6.) legyen világoskék.
+        3. A harmadik listaelem legyen félkövér és piros.
+        4. A táblázat páros sorai legyenek világosszürkék.
+        5. A táblázat páratlan sorai legyenek fehérek.
+        6. A .dobozok div-jei legyenek 60×60 px méretűek, középre zárt számokkal, világosszürke háttérrel.
+        7. A 3-mal osztható dobozok (3., 6.) legyenek narancsszínűek.
+        8. Az első doboz legyen zöld, az utolsó legyen piros.
+        9. (Haladóknak) Az első három doboz fokozatosan sötétedő árnyalatban jelenjen meg!
+        ------------------------------------------
+        */
+
+      /* Ez a beágyazott <style> csak az oldal szebb megjelenéséhez kell, 
+           a tanulók által szerkesztendő style.css nem tartalmazza ezt. */
+    </style>
+  </head>
+  <body>
+    <h1>nth-child() gyakorló feladat</h1>
+
+    <div class="feladatlista">
+      <h2>Feladatleírás</h2>
+      <ol>
+        <li>Minden listaelem (li) kapjon halvány szürke háttérszínt.</li>
+        <li>Minden második listaelem (2., 4., 6.) legyen világoskék.</li>
+        <li >A harmadik listaelem legyen félkövér és piros betűszínű.</li>
+        <li>A táblázat páros sorai legyenek világosszürkék.</li>
+        <li>A táblázat páratlan sorai legyenek fehérek.</li>
+        <li>
+          A .dobozok div-jei legyenek 60×60 px méretűek, középre zárt számokkal,
+          világosszürke háttérrel.
+        </li>
+        <li>A 3-mal osztható dobozok (3., 6.) legyenek narancsszínűek.</li>
+        <li>Az első doboz legyen zöld, az utolsó legyen piros.</li>
+        <li>
+          (Haladóknak) Az első három doboz fokozatosan sötétedő árnyalatban
+          jelenjen meg!
+        </li>
+      </ol>
+      <p>
+        <strong>Feladat:</strong> csak a <code>style.css</code> fájlban dolgozz,
+        a HTML-t ne módosítsd!
+      </p>
+    </div>
+
+    <section>
+      <h2>1. Lista elemek</h2>
+      <ul class="lista">
+        <li>alma</li>
+        <li>körte</li>
+        <li>szilva</li>
+        <li>barack</li>
+        <li>narancs</li>
+        <li>banán</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Táblázat</h2>
+      <table class="tabla" border="1" cellspacing="0" cellpadding="5">
+        <tr>
+          <td>1. sor</td>
+        </tr>
+        <tr>
+          <td>2. sor</td>
+        </tr>
+        <tr>
+          <td>3. sor</td>
+        </tr>
+        <tr>
+          <td>4. sor</td>
+        </tr>
+        <tr>
+          <td>5. sor</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Dobozok</h2>
+      <div class="dobozok">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+      </div>
+    </section>
+  </body>
+</html>

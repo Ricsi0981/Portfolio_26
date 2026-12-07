@@ -1,0 +1,22 @@
+td {
+  border: 2px black solid;
+  width: 75px;
+  height: 75px;
+  text-align: center;
+}
+
+table {
+  border: 4px black double;
+}
+
+table tr:nth-child(even) :nth-child(even) {
+  background-color: black;
+}
+
+table tr:nth-child(odd) :nth-child(odd) {
+  background-color: black;
+}
+
+.kep {
+  width: 50px;
+}

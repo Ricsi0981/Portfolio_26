@@ -1,0 +1,36 @@
+#kep {
+  height: 250px;
+
+  display: block;
+}
+
+#button1 {
+  background-color: blue;
+  width: 100px;
+  height: 35px;
+  color: white;
+}
+
+#button2 {
+  background-color: blue;
+  width: 100px;
+  height: 35px;
+  color: white;
+}
+
+#button3 {
+  background-color: rgb(73, 236, 58);
+  width: 100px;
+  height: 35px;
+  color: white;
+  border: none;
+}
+
+h2 {
+  text-align: left;
+  margin-top: 20px;
+}
+
+#slider {
+  width: 500px;
+}

@@ -1,0 +1,45 @@
+* {
+  border: 1px red solid;
+}
+
+.container {
+  display: grid;
+  gap: 5px;
+  grid-template-areas:
+    "he he"
+    "s1 a1"
+    "s2 a2"
+    "s2 a2"
+    "s3 a2"
+    "fo fo";
+  grid-template-columns: 60% 40%;
+  grid-template-rows: 100px 200px 100px 100px 200px 100px;
+}
+
+#d1 {
+  grid-area: he;
+}
+
+#d2 {
+  grid-area: s1;
+}
+
+#d3 {
+  grid-area: s2;
+}
+
+#d4 {
+  grid-area: s3;
+}
+
+#d5 {
+  grid-area: a1;
+}
+
+#d6 {
+  grid-area: a2;
+}
+
+#d7 {
+  grid-area: fo;
+}

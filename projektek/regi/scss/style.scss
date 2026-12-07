@@ -1,0 +1,17 @@
+$szin1: green;
+$kisbetu: 8px;
+$nagybetu: 24px;
+
+h1 {
+  color: $szin1;
+  font-size: $nagybetu;
+}
+
+p {
+  font-size: $kisbetu;
+  color: $szin1;
+}
+
+hr {
+  color: $szin1;
+}

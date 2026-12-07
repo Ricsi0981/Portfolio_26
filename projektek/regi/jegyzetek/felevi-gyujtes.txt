@@ -1,0 +1,13 @@
+Ezeket vettük:
+
+Flex
+Nth CHILD
+Kép pozicionalas
+Margin
+Border
+style CSS használása
+Class
+ID
+Táblázat(Table) < td, th, 
+Positions( absolute, fixed, relative, sticky, static)
+Divs

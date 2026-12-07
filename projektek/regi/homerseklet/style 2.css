@@ -1,0 +1,58 @@
+#bal{    
+  background-color: lightblue;    
+  width: 40%;    
+  float: left;    
+  height: 300px;
+  margin:5px;
+  padding:5px;
+}
+ 
+#jobb{    
+  height: 300px;    
+  background-color: lightgreen;    
+  width: 50%;    
+  float: right;
+  margin:5px;
+  padding:5px;
+}
+
+main{    
+  padding: 30px;
+}
+ 
+#alap{    
+  position: relative;    
+}
+
+table{
+  background-color: darkmagenta;
+  width:100%;
+  margin:auto;
+  text-align: center;
+}
+
+#doboz{
+  height:240px;
+  background-color: aquamarine;
+}
+
+#szam{
+  background-color: aqua;
+  height:50px;
+  font-size: 11px;
+}
+
+td{
+  width: 3.3%;
+  padding: 1px;
+}
+
+#doboz td div{
+  background-color: black;
+  height: 20px; 
+  width: 100%;
+}
+
+.oszlop {
+  position: relative;
+}

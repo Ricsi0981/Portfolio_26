@@ -1,0 +1,54 @@
+body {
+  font-family: sans-serif;
+  margin: 30px;
+  background: #fafafa;
+  color: #222;
+}
+h1,
+h2 {
+  color: #2c3e50;
+}
+section {
+  margin-bottom: 2em;
+}
+.feladatlista {
+  background: #eef;
+  padding: 1em;
+  border-left: 4px solid #88f;
+  border-radius: 4px;
+}
+
+.dobozok {
+  display: flex;
+  gap: 10px;
+}
+.dobozok div {
+  border: 1px solid #ccc;
+  padding: 1em;
+}
+li {
+  background-color: lightgray;
+}
+
+li:nth-child(2n) {
+  color: lightblue;
+}
+
+li:nth-child(even) {
+  color: lightslategray;
+}
+li:nth-child(odd) {
+  color: white;
+}
+
+li:nth-child(3) {
+  color: red;
+  font-weight: bold;
+}
+
+.dobozok > div {
+  height: 60px;
+  width: 60px;
+  text-align: center;
+  align-items: center;
+}

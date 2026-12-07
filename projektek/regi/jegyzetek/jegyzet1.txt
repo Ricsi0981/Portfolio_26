@@ -1,0 +1,29 @@
+Meta adatok:
+
+Szerveren tárolt adat amit a gépünk használ.
+
+meta name "keywords" = segít a rákeresésre Search Engine Optimalicazio SEO. 
+
+"description" leírás, a böngészők oda rakják a megtalált oldalhoz. 
+
+
+
+
+
+
+
+
+
+
+revised – az utolso frissitese az oldalnak.
+
+<meta name="revised" content="2025-11-17">
+ 
+
+revisited after – ennyi időnként ellenőrizze egy bot az oldalt.
+
+<meta name="revisit-after" content="7 days">
+
+
+copyright – a tartalom tujlajdonosa.
+<meta name="copyright" content="© 2025 Ricsi">

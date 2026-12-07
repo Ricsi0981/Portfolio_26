@@ -1,0 +1,60 @@
+.Logo {
+  float: left;
+  width: 150px;
+  background-color: transparent;
+  height: auto;
+}
+
+.felsoNav {
+  border-top: 100 px;
+}
+
+button {
+  border: none;
+  color: rgb(0, 0, 0);
+  padding: 15px 32px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  margin: 20px 10px;
+  cursor: pointer;
+}
+
+body {
+  background-color: rgb(255, 231, 17);
+  margin: 0px;
+}
+
+header {
+  background-color: cyan;
+  display: flex;
+  align-items: center;
+}
+
+button:hover {
+  background-color: rgba(0, 238, 255, 0.5);
+  border-radius: px;
+}
+
+.sectionDiv {
+  padding-left: 20px;
+  padding-right: 10px;
+  display: inline-block;
+  background-color: rgb(255, 174, 0);
+  margin-left: 50px;
+  margin-bottom: 100px;
+}
+
+section {
+  margin: 70px;
+  background-color: rgb(255, 255, 255);
+}
+
+.Summary {
+  padding-left: 20px;
+  padding-right: 30px;
+  background-color: rgb(255, 174, 0);
+  margin-left: 50px;
+  margin-bottom: 100px;
+  margin-right: 1230px;
+}

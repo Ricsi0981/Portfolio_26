@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólió – LC Boot</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap");
+
+      body {
+        margin: 0;
+        background: #0b0e11;
+        color: #33ff99;
+        font-family: "Share Tech Mono", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .boot-screen {
+        text-align: center;
+      }
+
+      .boot-line {
+        width: 400px;
+        height: 8px;
+        background: #555;
+        margin: 20px auto;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+
+      .boot-progress {
+        height: 100%;
+        width: 0%;
+        background: #33ff99;
+        animation: loading 3s forwards;
+      }
+
+      @keyframes loading {
+        0% {
+          width: 0%;
+        }
+        100% {
+          width: 100%;
+        }
+      }
+
+      .welcome {
+        display: none;
+        font-size: 24px;
+        margin-top: 20px;
+      }
+
+      .boot-button {
+        display: none;
+        margin-top: 20px;
+        padding: 10px 30px;
+        font-family: "Share Tech Mono", monospace;
+        font-size: 16px;
+        background: #0b0f14;
+        color: #33ff99;
+        border: 1px solid #33ff99;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .boot-button:hover {
+        background: #11221b;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="boot-screen">
+      <div class="boot-line"><div class="boot-progress"></div></div>
+      <div class="welcome">Welcome to LC Terminal!</div>
+      <button class="boot-button">Boot</button>
+    </div>
+
+    <script>
+      const progress = document.querySelector(".boot-progress");
+      const welcome = document.querySelector(".welcome");
+      const bootBtn = document.querySelector(".boot-button");
+
+      progress.addEventListener("animationend", () => {
+        welcome.style.display = "block";
+        bootBtn.style.display = "inline-block";
+      });
+
+      bootBtn.addEventListener("click", () => {
+        window.location.href = "index.html";
+      });
+    </script>
+  </body>
+</html>
